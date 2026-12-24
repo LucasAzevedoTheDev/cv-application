@@ -8,6 +8,8 @@
 
 A CV builder made with React: fill in a form, submit it, and get a formatted CV. This project is part of [The Odin Project's](https://www.theodinproject.com/) React curriculum, focused on state and props.
 
+[Live Demo](https://cv-application-blond-five.vercel.app)
+
 ![App screenshot](screenshot.png)
 
 ## Features
