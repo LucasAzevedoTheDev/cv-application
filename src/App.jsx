@@ -4,12 +4,13 @@ import CV from "./components/CV.jsx";
 
 export default function App() {
   const [isEditing, setIsEditing] = useState(true);
+  const [cvData, setCvData] = useState({});
 
   function handleSubmit(event) {
     event.preventDefault();
     setIsEditing(false);
     const data = Object.fromEntries(new FormData(event.target));
-    console.log(data);
+    setCvData(data);
   }
 
   function handleEdit() {
@@ -22,7 +23,7 @@ export default function App() {
       {isEditing ? (
         <Form onSubmit={handleSubmit} />
       ) : (
-        <CV onClick={handleEdit} />
+        <CV onClick={handleEdit} cvData={cvData} />
       )}
     </div>
   );
