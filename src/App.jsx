@@ -21,7 +21,7 @@ export default function App() {
     <div>
       <h1>CV Application</h1>
       {isEditing ? (
-        <Form onSubmit={handleSubmit} />
+        <Form onSubmit={handleSubmit} cvData={cvData} />
       ) : (
         <CV onClick={handleEdit} cvData={cvData} />
       )}
