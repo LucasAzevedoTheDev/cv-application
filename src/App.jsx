@@ -8,6 +8,8 @@ export default function App() {
   function handleSubmit(event) {
     event.preventDefault();
     setIsEditing(false);
+    const data = Object.fromEntries(new FormData(event.target));
+    console.log(data);
   }
 
   function handleEdit() {
