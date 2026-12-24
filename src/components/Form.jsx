@@ -1,6 +1,6 @@
-export default function Form() {
+export default function Form({onSubmit}) {
   return (
-    <form>
+    <form onSubmit={onSubmit}>
       <fieldset>
         <legend>General Information</legend>
         <label htmlFor="name">Name</label>
