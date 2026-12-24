@@ -1,0 +1,85 @@
+:root {
+  --ink: #1c232d;
+  --muted: #5b6675;
+  --line: #dce1e8;
+  --accent: #23497d;
+  --accent-dark: #183459;
+  --page: #e6eaf0;
+  --paper: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 64px 24px 96px;
+  background: var(--page);
+  color: var(--ink);
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+#root {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+h1 {
+  margin: 0 0 32px;
+  text-align: center;
+  font-size: 2rem;
+  line-height: 1.2;
+}
+
+.sheet {
+  padding: 64px 72px;
+  border-radius: 4px;
+  background: var(--paper);
+  box-shadow: 0 1px 2px rgb(28 35 45 / 12%), 0 16px 40px rgb(28 35 45 / 10%);
+}
+
+button {
+  display: block;
+  min-width: 160px;
+  margin: 32px auto 0;
+  padding: 14px 32px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--accent);
+  color: #ffffff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--accent-dark);
+}
+
+:focus-visible {
+  outline: 3px solid #86abdd;
+  outline-offset: 2px;
+}
+
+@media (max-width: 700px) {
+  body {
+    padding: 32px 16px 48px;
+  }
+
+  h1 {
+    margin-bottom: 24px;
+    font-size: 1.625rem;
+  }
+
+  .sheet {
+    padding: 32px 24px;
+  }
+
+  button {
+    width: 100%;
+    margin-top: 24px;
+  }
+}

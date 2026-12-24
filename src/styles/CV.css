@@ -1,0 +1,86 @@
+.cv {
+  overflow-wrap: anywhere;
+}
+
+.cv p {
+  margin: 0;
+}
+
+.cv header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 24px;
+  padding-bottom: 28px;
+  border-bottom: 3px solid var(--accent);
+  color: var(--muted);
+}
+
+.cv h2 {
+  width: 100%;
+  margin: 0 0 8px;
+  color: var(--ink);
+  font-size: 2.75rem;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  text-align: center;
+}
+
+.cv section {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: 32px;
+  margin-top: 44px;
+}
+
+.cv h3 {
+  grid-column: 1 / -1;
+  margin: 0 0 16px;
+  color: var(--accent);
+  font-size: 1.375rem;
+  line-height: 1.3;
+  text-align: center;
+}
+
+.cv .title {
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+.cv .subtitle,
+.cv .description {
+  grid-column: 1 / -1;
+}
+
+.cv .description {
+  max-width: 65ch;
+  margin-top: 16px;
+  white-space: pre-line;
+}
+
+.cv .dates {
+  display: flex;
+  align-items: center;
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+
+.cv .dates p + p:not(:empty)::before {
+  content: "–";
+  margin: 0 8px;
+}
+
+@media (max-width: 700px) {
+  .cv h2 {
+    font-size: 2rem;
+  }
+
+  .cv section {
+    display: block;
+    margin-top: 36px;
+  }
+
+  .cv .dates {
+    margin-top: 4px;
+  }
+}
